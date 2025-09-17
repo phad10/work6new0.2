@@ -1,0 +1,20 @@
+def display_month_name(month_number):
+    """
+    This function takes a month number (1-12) and prints the corresponding month name.
+    """
+    months = {
+        1: "January", 2: "February", 3: "March", 4: "April",
+        5: "May", 6: "June", 7: "July", 8: "August",
+        9: "September", 10: "October", 11: "November", 12: "December"
+    }
+    
+    if month_number in months:
+        print(f"The month is {months[month_number]}.")
+    else:
+        print("Invalid month number. Please enter a number between 1 and 12.")
+
+# Example usage:
+display_month_name(5)  
+# Expected output: The month is May.
+display_month_name(13) 
+# Expected output: Invalid month number. Please enter a number between 1 and 12.

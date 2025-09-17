@@ -1,0 +1,14 @@
+def calculate_discounted_price(price, discount):
+    """
+    This function calculates the price after applying a discount percentage.
+    """
+    discount_amount = price * (discount / 100)
+    final_price = price - discount_amount
+    return final_price
+
+# Example usage:
+original_price = 1000
+discount_percentage = 20
+final_price = calculate_discounted_price(original_price, discount_percentage)
+print(f"The final price after a {discount_percentage}% discount is {final_price} Baht.")
+# Expected output: The final price after a 20% discount is 800.0 Baht
